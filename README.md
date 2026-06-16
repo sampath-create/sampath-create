@@ -11,7 +11,7 @@
 ![](https://img.shields.io/badge/AWS-Cloud%20Foundations-9370DB?style=for-the-badge)
 ![](https://img.shields.io/badge/Generative%20AI-Google%20Cloud-8A2BE2?style=for-the-badge)
 
-![](https://img.shields.io/badge/Location-Netherlands%20%7C%20India-6A5ACD?style=flat-square)
+![](https://img.shields.io/badge/Location-kadapa%20%7C%20India-6A5ACD?style=flat-square)
 
 <a href="https://portfolio.example.com">
 <img src="https://img.shields.io/badge/Portfolio-Visit-8A2BE2?style=for-the-badge&logo=vercel&logoColor=white"/>
@@ -101,22 +101,7 @@ I enjoy transforming ideas into scalable products using modern engineering pract
 
 </p>
 
----
 
-# AI / ML Expertise
-
-| Domain           | Proficiency  | Details                                      |
-| ---------------- | ------------ | -------------------------------------------- |
-| Generative AI    | Advanced     | LLM Applications, Prompt Engineering         |
-| RAG Systems      | Advanced     | LangChain, Vector Databases, Semantic Search |
-| AI Agents        | Intermediate | LangGraph Workflows                          |
-| NLP              | Intermediate | Document Intelligence Systems                |
-| Machine Learning | Intermediate | Model Development & Evaluation               |
-| Deep Learning    | Intermediate | Neural Network Fundamentals                  |
-| Data Analytics   | Intermediate | Power BI, Data Visualization                 |
-| Cloud AI         | Intermediate | AWS & Google Cloud AI Services               |
-
----
 
 # Featured Projects
 
