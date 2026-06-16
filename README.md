@@ -112,14 +112,15 @@ I enjoy transforming ideas into scalable products using modern engineering pract
 
 A scalable full-stack messaging platform featuring real-time communication and disappearing messages.
 
-| Metric      | Details                           |
-| ----------- | --------------------------------- |
-| Stack       | React, FastAPI, MongoDB           |
-| Scale       | Multi-user architecture           |
-| Performance | Optimized message delivery        |
-| Security    | Authentication & secure APIs      |
-| Impact      | Reduced storage cost by 40%       |
-| Repository  | https://github.com/sampath-create |
+| Metric      | Details                                         |
+| ----------- | ---------------------------------               |
+| Stack       | React, FastAPI, MongoDB                         |
+| Scale       | Multi-user architecture                         |
+| Performance | Optimized message delivery                      |
+| Security    | Authentication & secure APIs                    |
+| Impact      | Reduced storage cost by 40%                     |
+| Repository  | https://github.com/sampath-create/rukus-chitchat|
+| LIVE        | rukus.nadamaluru.me                             |
 
 Implemented disappearing messages to minimize storage utilization while maintaining seamless user experience.
 
@@ -132,14 +133,14 @@ Implemented disappearing messages to minimize storage utilization while maintain
 
 An intelligent chatbot capable of understanding and answering questions from uploaded documents.
 
-| Metric      | Details                           |
-| ----------- | --------------------------------- |
-| Stack       | LangChain, Vector DB, Python      |
-| Scale       | 10+ document collections          |
-| Performance | Semantic retrieval optimization   |
-| Security    | Controlled document access        |
-| Impact      | Faster information discovery      |
-| Repository  | https://github.com/sampath-create |
+| Metric      | Details                                         |
+| ----------- | ---------------------------------               |
+| Stack       | LangChain, Vector DB, Python                    |
+| Scale       | 10+ document collections                        |
+| Performance | Semantic retrieval optimization                 |
+| Security    | Controlled document access                      |
+| Impact      | Faster information discovery                    |
+| Repository  |https://github.com/sampath-create/langchain-study|
 
 Built using Retrieval-Augmented Generation architecture for accurate contextual responses.
 
