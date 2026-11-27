@@ -1,370 +1,138 @@
-# <div align="center">
+<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=gradient&customColorList=6,12,18,24,30&text=Sampath%20Kumar&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38"/>
+# Nadamaluru Sampath Kumar
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Poppins\&weight=600\&size=28\&duration=3000\&pause=1000\&color=8A2BE2\&center=true\&vCenter=true\&width=1000\&lines=Computer+Science+\(AI+%26+ML\)+Student;Full+Stack+Developer;Generative+AI+Engineer;Cloud+%26+Software+Engineering+Enthusiast;Building+Scalable+AI-Powered+Products)](https://git.io/typing-svg)
+**Computer Science (AI & ML) Student | Generative AI & Backend Development**
 
-<br/>
+Building practical AI applications with Retrieval-Augmented Generation, agentic workflows, and reliable backend systems.
 
-![](https://img.shields.io/badge/B.Tech-CSE\(AI%20%26%20ML\)-6A0DAD?style=for-the-badge)
-![](https://img.shields.io/badge/CGPA-8.6%2F10-7B68EE?style=for-the-badge)
-![](https://img.shields.io/badge/AWS-Cloud%20Foundations-9370DB?style=for-the-badge)
-![](https://img.shields.io/badge/Generative%20AI-Google%20Cloud-8A2BE2?style=for-the-badge)
-
-![](https://img.shields.io/badge/Location-kadapa%20%7C%20India-6A5ACD?style=flat-square)
-
-<a href="https://portfolio.example.com">
-<img src="https://img.shields.io/badge/Portfolio-Visit-8A2BE2?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-
-<a href="https://linkedin.com/in/sampath25">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-6A5ACD?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:sampath2005h@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-7B68EE?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://github.com/sampath-create">
-<img src="https://img.shields.io/badge/GitHub-Profile-8A2BE2?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<br/>
-
-![](https://komarev.com/ghpvc/?username=sampath-create\&style=flat-square\&color=8A2BE2)
-![](https://img.shields.io/github/followers/sampath-create?style=flat-square\&color=7B68EE)
-![](https://img.shields.io/github/stars/sampath-create?affiliations=OWNER\&style=flat-square\&color=9370DB)
+[![Email](https://img.shields.io/badge/Email-sampath2005h%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:sampath2005h@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/sampath25)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-111827?style=flat-square&logo=vercel&logoColor=white)](https://sampath.nadamaluru.me/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/sampath-create)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/u/sampath-create/)
 
 </div>
 
 ---
 
-# About Me
+## About Me
 
-Software Engineering and AI/ML enthusiast currently pursuing **B.Tech in Computer Science (AI & ML)**. Passionate about designing scalable systems, developing intelligent applications, and building production-grade software that solves real-world problems.
+I am pursuing a **B.Tech in Computer Science and Engineering (AI & ML) at Vasireddy Venkatadri Institute of Technology (VVIT), Nambur**, with a current **CGPA of 8.63/10**.
 
-My interests span across:
+My work focuses on building Generative AI applications and backend systems. I have hands-on experience with RAG pipelines, agentic workflows, LLM guardrails, semantic retrieval, and database-backed applications. I enjoy improving system accuracy, latency, reliability, and security through practical engineering.
 
-* Full Stack Product Development
-* Generative AI Applications
-* Retrieval-Augmented Generation (RAG)
-* Cloud Computing & DevOps
-* Distributed Systems
-* Software Architecture
-* Performance Engineering
-* Open Source Development
+**Areas of interest:**
+- Generative AI, Large Language Models, and Agentic AI
+- Retrieval-Augmented Generation (RAG) and semantic search
+- LLM application security, guardrails, and evaluation
+- Backend development, databases, and performance optimization
+- Machine Learning and problem solving
 
-I enjoy transforming ideas into scalable products using modern engineering practices while maintaining strong focus on code quality, security, performance, and user experience.
+## Technical Skills
 
-### Open To
+| Category | Technologies |
+|---|---|
+| **Languages** | Python, JavaScript, SQL |
+| **Generative AI & LLMs** | RAG Pipelines, Agentic AI, LangChain, LangGraph, Prompt Engineering, Embeddings, NeMo Guardrails, Portkey LLM Gateway, Groq API, FlashRank |
+| **Machine Learning & Core CS** | Machine Learning, PyTorch, Data Structures and Algorithms, Computer Networks, Operating Systems |
+| **Backend & Frontend** | FastAPI, Node.js, Express, React, Streamlit |
+| **Databases & Vector Stores** | Qdrant Cloud, FAISS, Chroma, MongoDB, MySQL, Berkeley DB |
+| **Cloud & Tools** | AWS, Git, GitHub, Vercel, Postman, Power BI |
 
-* Software Engineering Internships
-* AI/ML Engineering Roles
-* Open Source Collaborations
-* Cloud & Backend Development
-* Startup Projects
-* Research Opportunities
+## Featured Projects
 
----
+### 1. NeuroAssist — Enterprise RAG System
 
-# Tech Stack
+[![Repository](https://img.shields.io/badge/GitHub-View%20Repository-181717?style=flat-square&logo=github)](https://github.com/sampath-create/production_rag)
+
+An enterprise-oriented RAG application built with **LangGraph, Qdrant Cloud, Gemini Embeddings, FlashRank, and NeMo Guardrails**. The system combines retrieval optimization, context-aware agentic workflows, and safeguards for LLM interactions.
+
+- Improved answer accuracy from **40% to 80%** across **20 evaluation test cases** by adding FlashRank re-ranking to the semantic retrieval pipeline.
+- Reduced end-to-end response latency from **60 seconds to 20 seconds** (approximately **67%**) by optimizing retrieval and query processing.
+- Added prompt-injection and jailbreak protection, off-topic query filtering, input/output validation, and sensitive-information filtering with NeMo Guardrails.
+- Integrated Portkey LLM Gateway with automatic fallback across multiple Groq API keys and rate limiting to improve inference reliability.
+- Built context-aware LangGraph workflows with multi-step query processing, conversation memory, and history-aware query planning.
+
+**Technology:** `LangGraph` `Qdrant Cloud` `Gemini Embeddings` `FlashRank` `NeMo Guardrails` `Portkey` `Groq API`
+
+### 2. Rukus — Real-Time Chat Platform
+
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Open-16A34A?style=flat-square&logo=vercel&logoColor=white)](https://rukus-chitchat.vercel.app/)
+
+A real-time messaging platform developed with **React, Node.js, Express, and MongoDB**, focused on secure communication and efficient message storage.
+
+- Reduced message storage consumption by approximately **40%** through disappearing messages and automatic message deletion.
+- Implemented JWT-based authentication, password hashing, protected API routes, and input validation to secure user accounts and messaging endpoints.
+- Developed real-time message exchange with efficient message storage and retrieval.
+
+**Technology:** `React` `Node.js` `Express` `MongoDB` `JWT`
+
+### 3. AIHUB-VVIT — Career-Guidance Platform
+
+[![Platform](https://img.shields.io/badge/Platform-Visit-2563EB?style=flat-square&logo=googlechrome&logoColor=white)](https://aihub-vvit.github.io/)
+
+Contributed to a career-guidance platform that helps junior students explore AI and technology career paths, identify required technical skills, and follow structured learning roadmaps.
+
+**Focus:** `Career Guidance` `Learning Roadmaps` `Student Mentorship`
+
+## Experience
+
+### High Performance Computing Intern — Centre for Development of Advanced Computing (CDAC)
+
+**April 2025 – July 2025**
+
+- Designed telecom traffic data storage using Berkeley DB, optimizing query performance for large-scale network topology and traffic matrices.
+- Built structured retrieval mechanisms to improve data access efficiency for enterprise-scale datasets.
+
+**Technologies:** `Python` `Berkeley DB` `Data Storage` `Query Optimization`
+
+### Event Operations Coordinator — TEDx VVIT
+
+**June 2024 – July 2024**
+
+- Coordinated speakers and on-ground logistics as part of a cross-functional team.
+- Supported event execution and audience engagement.
+
+## Education
+
+**B.Tech — Computer Science and Engineering (AI & ML)**  
+Vasireddy Venkatadri Institute of Technology (VVIT), Nambur  
+September 2023 – Present  
+**CGPA: 8.63/10**
+
+## Certifications
+
+- Generative AI — Google Cloud
+- Agentic AI — Coursera
+- Data Structures and Algorithms in Python — NPTEL
+- Introduction to Large Language Models — NPTEL
+- AWS Academy Graduate — Cloud Foundations
+- Data Analytics and Visualization Job Simulation — Accenture
+
+## Achievements
+
+- Secured a **Top 400 rank in Google PromptWars**, demonstrating prompt-engineering and problem-solving skills.
+- Solved **1,000+ Data Structures and Algorithms problems** across competitive programming platforms.
+- Organized and coordinated **6+ events at Balotsav VVIT**, supporting event execution and cross-functional coordination.
+
+## Coding Profile
+
+[![LeetCode](https://img.shields.io/badge/LeetCode-sampath--create-FFA116?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/u/sampath-create/)
+[![CodeChef](https://img.shields.io/badge/CodeChef-vvit23bq1a42b8-5B4638?style=flat-square&logo=codechef&logoColor=white)](https://www.codechef.com/users/vvit23bq1a42b8)
 
 ## Languages
 
-<p align="center">
+- **English:** Professional
+- **Telugu:** Native
+- **German:** Basic
 
-<img src="https://skillicons.dev/icons?i=python,js,java,mysql"/>
-
-</p>
-
-## Frontend
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=react,html,css,tailwind"/>
-
-</p>
-
-## Backend & Databases
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=fastapi,nodejs,mongodb,mysql"/>
-
-</p>
-
-## Cloud, DevOps & Tooling
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=aws,git,github,vercel,postman,vscode"/>
-
-</p>
-
-
-
-# Featured Projects
-
-<details>
-<summary><b>RUKUS — Real-Time Chat Platform</b></summary>
-
-### Description
-
-A scalable full-stack messaging platform featuring real-time communication and disappearing messages.
-
-| Metric      | Details                                         |
-| ----------- | ---------------------------------               |
-| Stack       | React, FastAPI, MongoDB                         |
-| Scale       | Multi-user architecture                         |
-| Performance | Optimized message delivery                      |
-| Security    | Authentication & secure APIs                    |
-| Impact      | Reduced storage cost by 40%                     |
-| Repository  | https://github.com/sampath-create/rukus-chitchat|
-| LIVE        | rukus.nadamaluru.me                             |
-
-Implemented disappearing messages to minimize storage utilization while maintaining seamless user experience.
-
-</details>
-
-<details>
-<summary><b>PDFChatBot — RAG Powered Knowledge Assistant</b></summary>
-
-### Description
-
-An intelligent chatbot capable of understanding and answering questions from uploaded documents.
-
-| Metric      | Details                                         |
-| ----------- | ---------------------------------               |
-| Stack       | LangChain, Vector DB, Python                    |
-| Scale       | 10+ document collections                        |
-| Performance | Semantic retrieval optimization                 |
-| Security    | Controlled document access                      |
-| Impact      | Faster information discovery                    |
-| Repository  |https://github.com/sampath-create/langchain-study|
-
-Built using Retrieval-Augmented Generation architecture for accurate contextual responses.
-
-</details>
-
-<details>
-<summary><b>Telecom Traffic Communication Platform</b></summary>
-
-### Description
-
-Enterprise-grade telecom data storage and retrieval system developed during CDAC Internship.
-
-| Metric      | Details                       |
-| ----------- | ----------------------------- |
-| Stack       | Berkeley DB, Python           |
-| Scale       | Large telecom datasets        |
-| Performance | Optimized query execution     |
-| Security    | Structured data management    |
-| Impact      | Improved retrieval efficiency |
-| Repository  | Private / Internship Project  |
-
-Implemented optimized storage structures for city mappings, traffic matrices, and network topology.
-
-</details>
-
----
-
-# Experience
-
-## Software Engineering Intern
-
-### CDAC
-
-**Duration:** Internship
-
-Worked on telecom traffic communication systems involving large-scale datasets and optimized storage architectures.
-
-#### Scope
-
-* Designed Berkeley DB-based storage solutions
-* Optimized query performance
-* Built efficient retrieval mechanisms
-* Worked with telecom network topology datasets
-
-**Skills**
-
-`Python` `Berkeley DB` `Database Design` `Performance Optimization`
-
----
-
-## TEDx VVIT
-
-### Event Operations Coordinator
-
-Managed speaker coordination and logistics to ensure successful event execution.
-
-#### Scope
-
-* Event planning
-* Speaker coordination
-* Team collaboration
-* Audience engagement
-
-**Skills**
-
-`Leadership` `Communication` `Operations`
-
----
-
-# Achievements
+## GitHub Statistics
 
 <div align="center">
 
-| Recognition                      | Details                             |
-| -------------------------------- | ----------------------------------- |
-| AWS Academy Graduate             | Cloud Foundations Certified         |
-| Google Cloud                     | Generative AI Learning Path         |
-| Accenture                        | Data Analytics Job Simulation       |
-| NPTEL                            | DSA in Python                       |
-| NPTEL                            | Introduction to LLM                 |
-| Academic Excellence              | 94.2% in Higher Secondary Education |
-| Engineering Academic Performance | CGPA 8.6/10                         |
-
-</div>
-
----
-
-# Certifications
-
-## AWS
-
-![](https://img.shields.io/badge/AWS-Cloud%20Foundations-FF9900?style=for-the-badge\&logo=amazonaws\&logoColor=white)
-
-## Oracle
-
-![](https://img.shields.io/badge/Oracle-Learning%20Path-F80000?style=for-the-badge\&logo=oracle\&logoColor=white)
-
-## NPTEL
-
-![](https://img.shields.io/badge/NPTEL-DSA%20in%20Python-6A0DAD?style=for-the-badge)
-
-![](https://img.shields.io/badge/NPTEL-Introduction%20to%20LLM-7B68EE?style=for-the-badge)
-
-## Cisco
-
-![](https://img.shields.io/badge/Cisco-Networking-1BA0D7?style=for-the-badge\&logo=cisco\&logoColor=white)
-
----
-
-# Coding Profiles
-
-<p align="center">
-
-<a href="https://leetcode.com/u/sampath-create/">
-<img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
-</a>
-
-<a href="https://www.geeksforgeeks.org/">
-<img src="https://img.shields.io/badge/GeeksforGeeks-Profile-0F9D58?style=for-the-badge&logo=geeksforgeeks&logoColor=white"/>
-</a>
-
-<a href="#">
-<img src="https://img.shields.io/badge/HackerRank-Profile-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white"/>
-</a>
-
-<a href="https://www.codechef.com/users/vvit23bq1a42b8">
-<img src="https://img.shields.io/badge/CodeChef-Profile-5B4638?style=for-the-badge"/>
-</a>
-
-</p>
-
----
-
-# GitHub Analytics
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=sampath-create&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=sampath-create&theme=tokyonight&hide_border=true"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sampath-create&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</div>
-
----
-
-# GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=sampath-create&theme=algolia&no-frame=true&row=2&column=4"/>
-
-</div>
-
----
-
-# Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=sampath-create&theme=tokyo-night&hide_border=true"/>
-
-</div>
-
----
-
-# Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/sampath-create/sampath-create/output/github-contribution-grid-snake-dark.svg"/>
-
-</div>
-
----
-
-# Current Focus
-
-```yaml
-Learning:
-  - Advanced System Design
-  - Agentic AI Systems
-  - Cloud Architecture
-  - MLOps
-
-Building:
-  - AI SaaS Applications
-  - Enterprise Full Stack Products
-  - RAG Based Systems
-
-Exploring:
-  - Multi-Agent Workflows
-  - Distributed Systems
-  - Vector Search Infrastructure
-
-Open To:
-  - Software Engineering Internships
-  - AI Engineering Opportunities
-  - Open Source Collaboration
-  - Startup Innovation
-```
-
----
-
-# Connect
-
-<div align="center">
-
-<a href="mailto:sampath2005h@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://linkedin.com/in/sampath25">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://github.com/sampath-create">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://portfolio.example.com">
-<img src="https://img.shields.io/badge/Portfolio-Visit-8A2BE2?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=sampath-create&show_icons=true&hide_border=true&rank_icon=github" alt="Sampath's GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sampath-create&layout=compact&hide_border=true" alt="Most used languages" />
 
 </div>
 
@@ -372,8 +140,8 @@ Open To:
 
 <div align="center">
 
-*"Engineering intelligent systems today to build the technology of tomorrow."*
+**Let's connect and build useful technology.**
+
+[Portfolio](https://sampath.nadamaluru.me/) · [LinkedIn](https://linkedin.com/in/sampath25) · [GitHub](https://github.com/sampath-create) · [Email](mailto:sampath2005h@gmail.com)
 
 </div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=gradient&customColorList=6,12,18,24,30"/>
